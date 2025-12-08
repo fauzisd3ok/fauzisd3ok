@@ -1,86 +1,80 @@
-# ✨ README — Anime Profile (Template)
+<div align="center">
 
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" alt="anime header" width="720" />
+<h1>Hi there, I'm Fauzi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"></h1>
+<h3>IT Support | Network Enthusiast | Tech Learner 🚀</h3>
+
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?color=38B2AC&size=22&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;IT+Support+and+Networking+Enthusiast;Always+Learning+New+Things" />
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+* 🔧 IT Support & Troubleshooting Specialist
+* 🌐 Strong interest in **Networking & Infrastructure**
+* 📚 Currently learning **Linux, Mikrotik & Cyber Security Basics**
+* 🎯 Target: Become a **Network Engineer / System Engineer**
+* 💻 Love working with: **LAN, Router, Server, Hardware**
+
+---
+
+## 🛠️ My Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,networking,git,github,vscode,html,css,mysql" />
 </p>
 
 ---
 
-## Hai! Saya Fauzi 👋
-
-Selamat datang di profil GitHub saya. Saya suka teknologi, coding, dan anime — jadi README ini bergaya *anime vibes* dengan elemen animasi dan kartu statistik yang keren.
-
-> *"夢見る心が、未来を動かす。"*
-
----
-
-### 🔭 Sedang dikerjakan
-
-* Membangun project *automation* untuk monitoring jaringan.
-* Mengembangkan portofolio IT support dengan dokumentasi lengkap.
-
----
-
-### 🛠️ Skill
-
-* **Platform & Tools:** Git, GitHub, Docker, Mikrotik, Windows Server
-* **Bahasa Pemrograman:** Bash, Python, PowerShell
-* **Lainnya:** Troubleshooting jaringan, monitoring, dokumentasi teknis
-
----
-
-### 🎧 Sekarang diputar
-
-<!-- Jika ingin otomatis menampilkan lagu, ganti link berikut dengan badge dari Last.fm atau service lain -->
-
-> `♪` *Tidak ada lagu sekarang — cuma soundtrack anime dan kopi.* ☕
-
----
-
-### 📊 Statistik (kartu dinamis)
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=dracula&count_private=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=dracula" alt="Top Languages" />
-</p>
-
-> *Ganti `USERNAME` dengan username GitHub Anda.*
-
----
-
-### 💌 Kontak
-
-* Email: `your.email@example.com`
-* LinkedIn: `https://www.linkedin.com/in/yourprofile`
-* Website/Portfolio: `https://your-site.example.com`
-
----
-
-### 🎨 Kustomisasi cepat
-
-* Ganti GIF header: ubah URL gambar di bagian atas.
-* Ubah kutipan anime: ganti teks pada blockquote.
-* Tambah animated badges: pakai [shields.io](https://shields.io/) untuk menambahkan badge custom.
-
----
-
-### 📁 Cara pakai
-
-1. Buat repository baru dengan nama **`<username>.github.io`** atau `README.md` pada repo profil (repo yang namanya sama seperti username GitHub Anda) untuk menampilkan README sebagai profil.
-2. Salin isi file ini jadi `README.md` di repo.
-3. Ganti `USERNAME` pada URL GitHub Readme Stats dengan username GitHub Anda.
-4. Commit & push — README akan muncul di profil Anda.
-
----
-
-<p align="center">
-  <img src="https://media.giphy.com/media/1BcfiGlOGXzQ0/giphy.gif" alt="anime footer" width="280" />
-
-  <br/>
-  Made with ❤️ and a little bit of otaku energy.
+  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight" height="160"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=USERNAME_KAMU&theme=tokyonight" height="160"/>
 </p>
 
 ---
 
-> Jika mau, saya bisa: menyesuaikan GIF, mengubah warna tema kartu statistik, atau membuat versi README yang menampilkan daftar projek dan screenshot interaktif. Beri tahu preferensi Anda!
+## 🧪 Current Projects
+
+* ✅ IT Support Case Study (Hangry)
+* ✅ Network Troubleshooting Documentation
+* ⏳ Mikrotik Lab & Simulation
+* ⏳ Cyber Security Basics
+
+---
+
+## 🌐 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/LINKEDIN_KAMU/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+
+  <a href="mailto:EMAIL_KAMU">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+  <a href="https://instagram.com/USERNAME_KAMU">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+![Snake animation](https://github.com/USERNAME_KAMU/USERNAME_KAMU/blob/output/github-contribution-grid-snake.svg)
+
+---
+
+<div align="center">
+
+### 💡 *"Keep learning, keep growing, stay curious."*
+
+⭐ Don't forget to follow me and give a star to my repositories!
+
+</div>
