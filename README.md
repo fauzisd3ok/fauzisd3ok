@@ -1,7 +1,8 @@
 <!-- MATRIX BANNER -->
 <p align="center">
-  <img src="https://media.giphy.com/media/QTfX9Ejfra3ZmNxh6B/giphy.gif" width="100%"/>
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F5FF&size=24&center=true&vCenter=true&width=600&lines=Welcome+To+My+GitHub+Profile+🚀;IT+Support+Specialist;Network+Engineer;Sysadmin+%26+Troubleshooter;Always+Leveling+Up+💻🔥"/>
 </p>
+
 
 <!-- NAME + TYPING -->
 <h1 align="center">⚡ Fauzi Syarifulloh Dayat ⚡</h1>
