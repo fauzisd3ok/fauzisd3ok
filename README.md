@@ -30,6 +30,8 @@
 ---
 
 ## 🐲 Fun Animation (Nailong Mode)
+<img src="https://media.giphy.com/media/your-gif.gif" width="400"/>
+
 
 <p align="center">
   <img src="https://media.tenor.com/0qBZqL_eebAAAAAC/nailong.gif" width="280px"/>
