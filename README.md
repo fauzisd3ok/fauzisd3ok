@@ -1,114 +1,57 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22d3ee&height=220&section=header&text=GOD+MODE:+FAUZI&fontSize=42&fontColor=22d3ee&animation=twinkling" />
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=2200&pause=600&color=22D3EE&center=true&vCenter=true&width=780&lines=WELCOME+TO+MY+CYBER+PROFILE;I'm+Fauzi+Syarifulloh+Dayat;IT+Support+%7C+Network+%7C+System+Engineer;Dark+Cyber+Mode+Activated;Terminal+Online+..." />
-
-<img src="https://media.tenor.com/G3IrU5HiGakAAAAC/anya-forger-spy-x-family.gif" width="200"/>
-
-<img src="https://media.tenor.com/0m80hPt6XG0AAAAd/pixel-anime.gif" width="320"/>
-
-</div>
-
----
-
-## 👁‍🗨 TERMINAL SIMULATION
-
-```bash
-> boot sequence initialized...
-> loading profile: fauzisd3ok
-> connecting to dark mainframe...
-> access level: GOD MODE ✅
-
-anya@cyber:~$ sudo power-up
-ACCESS GRANTED ⚡
-```
-
-*"Anya Mode: WAKU WAKU activated 😼"*
-
----
-
-## 🕶️ AGENT PROFILE
-
-```yaml
-Name     : Fauzi Syarifulloh Dayat
-Codename : fauzisd3ok
-Class    : Cyber Technomancer
-Role     : IT Support / Network & System Engineer
-Division : Dark Cyber Division
-Location : Indonesia
-Abilities:
-  - Troubleshooting System
-  - Network Configuration
-  - Server Deployment
-  - Security Analysis
-Dream    : Become Cyber Security Specialist & Network Architect
-Level    : ████████████ 99%
-```
-
----
-
-## ⚙️ CYBER SKILL ARRAY
-
+<!-- Header Animasi -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,nginx,github,html,css,js,mysql,bash,python,docker" />
+  <img src="https://media.giphy.com/media/HHWdyVKaKJfI8qqJKU/giphy.gif" width="200px"/>
 </p>
 
-<div align="center">
-
-| Skill              | Power           |
-| ------------------ | --------------- |
-| 🖥 IT Support      | ███████████ 98% |
-| 🌐 Networking      | ███████████ 95% |
-| 🔐 Cyber Security  | ██████████ 90%  |
-| ⚡ Automation       | █████████ 88%   |
-| 🧠 Problem Solving | ███████████ 99% |
-
-</div>
-
----
-
-## 📊 GITHUB CORE
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fauzisd3ok&show_icons=true&theme=radical&hide_border=true&title_color=22d3ee&icon_color=7c3aed" height="180"/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fauzisd3ok&theme=radical&hide_border=true&stroke=22d3ee" height="180"/>
-</div>
-
----
-
-## 🏆 GOD MODE TROPHIES
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=fauzisd3ok&theme=radical&no-frame=true&row=1&column=7" />
-</div>
-
----
-
-## 🌐 CONNECT WITH ME
+<h1 align="center">Hi 👋, I'm Fauzi Syarifulloh Dayat</h1>
+<h3 align="center">🚀 IT Support | Network Engineer | Tech Enthusiast</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/fauzisyarifullohdayat">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:syarifullohdayatfauzi@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-1F2937?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-  </a>
-
-  <a href="https://github.com/fauzisd3ok">
-    <img src="https://img.shields.io/badge/GITHUB-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee"/>
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?color=F7C873&size=22&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;An+IT+Support+who+loves+Networking+%26+Automation;Learning+New+Tech+Everyday+⚡" />
 </p>
 
 ---
 
-<div align="center">
+## ✨ About Me
 
-<h1>⚡ YOU ARE IN GOD MODE ⚡</h1>
-<h3>Dark Cyber × Anya Protocol Activated</h3>
+- 👨‍💻 I’m currently working as **IT Support / Network Support**
+- 🌱 I’m learning **Mikrotik, Linux, Cyber Security & Automation**
+- 🎯 Goal: Become **Network Engineer & Cloud Specialist**
+- ⚡ Fun fact: I love **anime + technology** (Anya is my spirit character 😆)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0f172a&height=160&section=footer&animation=twinkling" />
+---
 
-</div>
+## 🚀 Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Mikrotik-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux"/>
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows"/>
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5"/>
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME_KAMU&theme=tokyonight"/>
+</p>
+
+---
+
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=USERNAME_KAMU&label=PROFILE+VIEWS&color=blueviolet&style=flat-square" />
+</p>
+
+---
+
+## 🌸 Anya is Watching You
+
+<p align="center">
+  <img src="https://media.giphy.com/media/8PS2gdgSJykroQ/giphy.gif" width="300px"/>
+</p>
