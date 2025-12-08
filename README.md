@@ -1,1 +1,1 @@
-![My Animation](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTl6Zjd4dHJkaWYyMnlqbjNtOGpkODIzcHpubG9tZGd4bmt3dXliaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9jYABn4BjxBcPCvtt3/giphy.gif)
+![My Animation](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHdqZWhxejhyc254aGNhMGpwdHpiNzdnNGZsZ25heXQxM2NndDQ3biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fSnpRjH8ABqnpdD94O/giphy.gif)
