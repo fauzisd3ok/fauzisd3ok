@@ -29,4 +29,4 @@ Focus      :
   - Cyber Security (Learning)
   - Automation (Learning)
 Status     : Ready for Collaboration
-<p align="center"> <img src="https://img.shields.io/badge/Mikrotik-FF003C?style=for-the-badge&logo=router&logoColor=white"/> <img src="https://img.shields.io/badge/Networking-00F5FF?style=for-the-badge&logo=cisco&logoColor=black"/> <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-32D2A4?style=for-the-badge&logo=linux&logoColor=black"/> <img src="https://img.shields.io/badge/CCTV-6A00FF?style=for-the-badge&logo=securityscorecard&logoColor=white"/> <img src="https://img.shields.io/badge/Helpdesk-FF8C00?style=for-the-badge&logo=zendesk&logoColor=white"/> </p>
+
