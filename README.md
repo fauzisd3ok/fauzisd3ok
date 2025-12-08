@@ -17,6 +17,11 @@
 <tr>
 <td width="50%">
 
+<p align="center">
+  <img src="./snake_animation.gif" alt="Snake Game Animation" />
+</p>
+
+
 ## 👨‍💻 About Me
 
 ```yaml
