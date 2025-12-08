@@ -30,7 +30,7 @@
 ---
 
 ## 🐲 Fun Animation (Nailong Mode)
-<img src="./nailong.gif" width="400"/>
+<img src="./nailong.png" width="400"/>
 
 
 <p align="center">
