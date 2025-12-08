@@ -79,11 +79,4 @@ Saya lulusan Teknik Komputer (Universitas Brawijaya) dengan pengalaman di IT Inf
 
 ---
 
-### Ingin terhubung?
-Kalau ada peluang kerja, kolaborasi, atau sekadar ngobrol soal teknologi — hubungi saya lewat email atau LinkedIn! 🔗
-
----
-
-#### Cara pakai SVG animasi di README
-Cukup tempelkan blok SVG (pada bagian paling atas README ini) ke file `README.md`. GitHub akan merendernya langsung.
 
