@@ -29,11 +29,11 @@
 
 ---
 
-## 📊 GitHub Stats
+## 🐲 Fun Animation (Nailong Mode)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=USERNAME_KAMU&theme=tokyonight" height="160"/>
+  <img src="https://media.tenor.com/0qBZqL_eebAAAAAC/nailong.gif" width="280px"/>
+  <img src="https://media.tenor.com/1W8xkMDtKyoAAAAi/nailong.gif" width="200px"/>
 </p>
 
 ---
