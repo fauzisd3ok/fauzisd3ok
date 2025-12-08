@@ -65,12 +65,6 @@
 
 ---
 
-## 🐍 Contribution Snake
-
-![Snake animation](https://github.com/USERNAME_KAMU/USERNAME_KAMU/blob/output/github-contribution-grid-snake.svg)
-
----
-
 <div align="center">
 
 ### 💡 *"Keep learning, keep growing, stay curious."*
