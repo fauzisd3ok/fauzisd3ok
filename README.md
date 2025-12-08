@@ -44,15 +44,8 @@
 
 ---
 
-## 📊 GitHub Stats (Animated)
+<img src="https://raw.githubusercontent.com/USERNAME_KAMU/USERNAME_KAMU/output/github-contribution-grid-snake.svg">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=ffffff"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME_KAMU&theme=tokyonight&background=0f172a&ring=38bdf8&fire=38bdf8&currStreakNum=ffffff&sideNums=ffffff"/>
-</p>
 
 ---
 
