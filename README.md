@@ -1,6 +1,6 @@
 <!-- MATRIX BANNER -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F5FF&size=24&center=true&vCenter=true&width=600&lines=Welcome+To+My+GitHub+Profile+🚀;IT+Support+Specialist;Network+Engineer;Sysadmin+%26+Troubleshooter;Always+Leveling+Up+💻🔥"/>
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F5FF&size=24&center=true&vCenter=true&width=600&lines=Welcome+To+My+GitHub+Profile+🚀;"/>
 </p>
 
 
