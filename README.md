@@ -24,4 +24,4 @@ I have experience handling network, server, hardware, and software troubleshooti
 * 📧 Email: **[syarifullohdayatfauzi@gmail.com](mailto:syarifullohdayatfauzi@gmail.com)**
 * 📱 WhatsApp: **+62 851-5738-8869**
 * 💼 LinkedIn: [https://www.linkedin.com/in/fauzisyarifullohdayat](https://www.linkedin.com/in/fauzisyarifullohdayat)
-* 💻 GitHub: [https://github.com/[your-github-username](https://github.com/[your-github-username)]
+* 💻 GitHub: [https://github.com/[your-github-username](https://github.com/fauzisd3ok)]
